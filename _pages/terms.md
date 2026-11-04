@@ -37,3 +37,7 @@ If you wish to disable cookies, you may do so through your web browser options. 
 #### Google Analytics
 
 Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+
+#### Firebase
+
+The optional listen-then-vote clip on the homepage records an anonymous choice in Google Firebase (Firestore). It stores option counts, not names or email addresses. The vote request may include a coarse rate-limit signal such as IP address. You can read the [Firebase Privacy Policy](https://firebase.google.com/support/privacy).

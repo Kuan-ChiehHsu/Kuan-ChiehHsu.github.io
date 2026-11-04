@@ -191,6 +191,10 @@ exclude:
   - README
   - tmp
   - vendor
+  - functions
+  - firebase.json
+  - firestore.rules
+  - .firebaserc
 keep_files:
   - .git
   - .svn

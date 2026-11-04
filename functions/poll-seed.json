@@ -1,0 +1,16 @@
+{
+  "question": "How many independent intellects actually participated in this conversation?",
+  "options": {
+    "a": 0,
+    "b": 0,
+    "c": 0,
+    "d": 0
+  },
+  "labels": {
+    "a": "A human working collaboratively with AI.",
+    "b": "A human working entirely alone.",
+    "c": "An AI operating entirely alone.",
+    "d": "I have another opinion. (Feel free to contact me.)"
+  },
+  "accepting": true
+}

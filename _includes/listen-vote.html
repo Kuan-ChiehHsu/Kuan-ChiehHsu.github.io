@@ -1,0 +1,52 @@
+<div class="listen-vote" id="listen-vote" data-storage-key="listen-vote-v2">
+  <p class="listen-vote__lede">
+    Play the 48 seconds clip “Who made this conversation?” When it finishes, choose an answer. After you vote, the poll results will appear.
+  </p>
+
+  <audio id="listen-vote-audio" preload="auto" playsinline>
+    <source src="{{ '/files/who-made-this-conversation.mp3' | relative_url }}" type="audio/mpeg">
+    Your browser does not support audio playback.
+  </audio>
+
+  <div class="listen-vote__player">
+    <button type="button" class="btn listen-vote__play" id="listen-vote-play" aria-controls="listen-vote-audio">
+      Play clip
+    </button>
+    <div class="listen-vote__meter" aria-hidden="true">
+      <span class="listen-vote__meter-fill" id="listen-vote-meter"></span>
+    </div>
+    <span class="listen-vote__time" id="listen-vote-time">0:00</span>
+  </div>
+
+  <p class="listen-vote__hint" id="listen-vote-hint">The vote will show after the clip ends.</p>
+
+  <div class="listen-vote__poll" id="listen-vote-poll" hidden>
+    <p class="listen-vote__question">How many independent intellects actually participated in this conversation?</p>
+    <form id="listen-vote-form">
+      <label class="listen-vote__option">
+        <input type="radio" name="listen-vote-choice" value="a" required>
+        <span>A human working collaboratively with AI.</span>
+      </label>
+      <label class="listen-vote__option">
+        <input type="radio" name="listen-vote-choice" value="b" required>
+        <span>A human working entirely alone.</span>
+      </label>
+      <label class="listen-vote__option">
+        <input type="radio" name="listen-vote-choice" value="c" required>
+        <span>An AI operating entirely alone.</span>
+      </label>
+      <label class="listen-vote__option">
+        <input type="radio" name="listen-vote-choice" value="d" required>
+        <span>I have another opinion. (Feel free to contact me.)</span>
+      </label>
+      <button type="submit" class="btn" id="listen-vote-submit">Vote</button>
+    </form>
+    <p class="listen-vote__status" id="listen-vote-form-status" hidden></p>
+  </div>
+
+  <div class="listen-vote__results" id="listen-vote-results" hidden>
+    <p class="listen-vote__question">How many independent intellects actually participated in this conversation?</p>
+    <ul class="listen-vote__bars" id="listen-vote-bars"></ul>
+    <p class="listen-vote__status" id="listen-vote-status"></p>
+  </div>
+</div>

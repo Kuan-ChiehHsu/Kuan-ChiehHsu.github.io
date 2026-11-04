@@ -11,9 +11,16 @@ I’m a Research Staff in the Computing & Data Sciences Department at Brookhaven
 
 [CV]({{ '/files/Kuan_Chieh_Hsu_resume_main.pdf'}})
 
+{% include listen-vote.html %}
+
+<p class="notice" role="note">
+  <i class="fas fa-fw fa-note-sticky icon-pad-right" aria-hidden="true"></i>I reserve the right to terminate this experiment at any time, as well as the right of final interpretation of all data. Do not exploit the voting experiment in any form. This experiment was conducted with no intention to mislead or cause any harm to the public; rather, its purpose is to foster and promote perspectives regarding artificial intelligence (AI). For further engagement, you are welcome to visit my channel via the link below.
+</p>
+
 I'm a recreational philosopher. If you enjoy my [podcast channel]({{ '/misc/#my-podcast-project' | relative_url }}), I would love to hear your thoughts. 
 
 ## News
+- **Nov 2026** The homepage social experiment is out! 
 - **Oct 2026** Next chapter of ModSim workshop: <a href="https://www.bnl.gov/newsroom/news.php?a=223147">[NEWS]</a>
 - **Oct 2026** one AI for Science Workshop at NeurIPS paper is accepted!
 - **Sep 2026** one PMBS workshop paper is accepted!

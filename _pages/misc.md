@@ -29,9 +29,9 @@ http://localhost:4000/
 
 調度市政府站的跨年人潮，看看你能讓雙列排隊維持多久。
 
-<p><a href="{{ '/stand-together/' | relative_url }}"><strong>開啟遊戲 · Play on mobile or desktop</strong></a> <small>（v1.0.2）</small></p>
+<p><a href="{{ '/stand-together/' | relative_url }}"><strong>開啟遊戲 · Play on mobile or desktop</strong></a> <small>（v1.1.0）</small></p>
 
-<iframe class="fitvidsignore" title="左右都站 · Stand Together" lang="zh-Hant-TW" src="{{ '/stand-together/' | relative_url }}?v=b91fb54088df" loading="lazy" width="420" height="840" style="display:block;width:100%;max-width:420px;max-width:min(420px,43svh);height:auto;aspect-ratio:1 / 2;border:0;border-radius:12px;margin:0 auto 1.25rem;background:#081321"></iframe>
+<iframe class="fitvidsignore" title="左右都站 · Stand Together" lang="zh-Hant-TW" src="{{ '/stand-together/' | relative_url }}?v=1c3e74b1f334" loading="lazy" width="420" height="840" style="display:block;width:100%;max-width:420px;max-width:min(420px,43svh);height:auto;aspect-ratio:1 / 2;border:0;border-radius:12px;margin:0 auto 1.25rem;background:#081321"></iframe>
 <!-- stand-together:end -->
 
 - 2048 Learner on Google AI Studio: 
